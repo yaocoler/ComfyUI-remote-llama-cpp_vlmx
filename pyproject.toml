@@ -1,0 +1,17 @@
+[project]
+name = "comfyui-remote-llama-cpp-vlmx"
+version = "0.1.0"
+description = "Connect ComfyUI to a remote OpenAI-compatible llama.cpp multimodal server"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = ["requests", "numpy", "pillow"]
+
+[project.urls]
+Repository = "https://github.com/yaocoler/ComfyUI-remote-llama-cpp_vlmx"
+Documentation = "https://github.com/yaocoler/ComfyUI-remote-llama-cpp_vlmx#readme"
+"Bug Tracker" = "https://github.com/yaocoler/ComfyUI-remote-llama-cpp_vlmx/issues"
+
+[tool.comfy]
+PublisherId = "yaocoler"
+DisplayName = "ComfyUI Remote llama.cpp VLM"
+Icon = ""
